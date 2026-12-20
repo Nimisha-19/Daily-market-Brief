@@ -100,9 +100,3 @@ For a one-off change, add it after the command:
 `/reddit-daily just r/pennystocks, last 48 hours`.
 
 Not financial advice. It reports what people and news sources are saying.
-
----
-
-## Credits
-
-This project was built as a collaboration with [@zeelgithub](https://github.com/zeelgithub). The original repository is [zeelgithub/reddit-market-brief-skills](https://github.com/zeelgithub/reddit-market-brief-skills); all credit for the original work goes to its author.
